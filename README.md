@@ -65,6 +65,6 @@ This project involves application development, cloud deployment, infrastructure 
 
 ---
 
-**Project Status:** Initial Development
+**Project Status:** Initial Development...
 
 **Goal:** Build and deploy a secure, scalable, and production-ready Dating Application.
